@@ -1,5 +1,5 @@
 # A-Monte-Carlo-benchmark-of-FFT-MUSIC-ESPRIT-and-SERBES
-# FFT, MUSIC, ESPRIT and SERBES for Stator Inter-Turn Fault Detection
+FFT, MUSIC, ESPRIT and SERBES for Stator Inter-Turn Fault Detection
 
 This repository contains the MATLAB implementation used in the study:
 
